@@ -9,5 +9,13 @@ public class Pendu {
       System.out.println("Félicitation");
     else
     System.out.println("Vous avez perdu")
+    int score = 0;
+    int victoire = 0;
+    if (reponse.equals(mot)){
+      score = score + 10;
+      victoire = victoire + 1;
+    }
+    System.out.println ("score : " + score);
+    System.out.println ("victoire : " + victoire);
   }
 }
